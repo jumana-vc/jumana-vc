@@ -42,9 +42,9 @@
 
 <table>
 <tr>
-<td width="550" bgcolor="#211D2B">
+<td width="50%" bgcolor="#211D2B">
 
-<h3 align="center">📊 Customer Churn Analysis&Prediction</h3>
+<h3 align="center">📊 Customer Churn Analysis & Prediction</h3>
 
 <p align="center">
 Customer behaviour analysis and churn prediction using Machine Learning.
@@ -58,15 +58,42 @@ Customer behaviour analysis and churn prediction using Machine Learning.
 <p align="center">
 Python · Pandas · NumPy · Seaborn · Scikit-learn
 </p>
+
 <p align="center">
-  <a href="https://github.com/jumana-vc/Customer-Churn-Analysis-Prediction">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-9B7BCE?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="https://github.com/jumana-vc/Customer-Churn-Analysis-Prediction">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-9B7BCE?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </p>
+
+</td>
+
+<td width="50%" bgcolor="#211D2B">
+
+<h3 align="center">🏦 Loan Approval Prediction</h3>
+
+<p align="center">
+Loan applicant analysis and approval prediction using Machine Learning classification algorithms.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/86.18%25%20Accuracy-8E3D72?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Logistic%20Regression-6B4EFF?style=for-the-badge"/>
+</p>
+
+<p align="center">
+Python · Pandas · NumPy · Seaborn · Scikit-learn
+</p>
+
+<p align="center">
+<a href="https://github.com/jumana-vc/Loan-Approval-Prediction">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-9B7BCE?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
 </td>
 </tr>
 </table>
-
+ 
 </div>
 <h2 align="center">
   <img src="https://img.shields.io/badge/✦%20LET'S%20CONNECT-9B7BCE?style=for-the-badge&labelColor=211D2B"/>

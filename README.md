@@ -112,6 +112,10 @@ Python · Pandas · NumPy · Seaborn · Scikit-learn
 <a href="mailto:jumanajaleel205@gmail.com">
   <img src="https://img.shields.io/badge/Email-E56B35?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+&nbsp;&nbsp;
+<a href="https://jumana-vc.github.io/jumana-portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-9B7BCE?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 </div>
 
